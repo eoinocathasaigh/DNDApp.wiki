@@ -2,7 +2,7 @@ Welcome to the DNDApp wiki!
 This application was developed in the Ionic Programming language as a hub for beginners to experience the role-playing game of Dungeons & Dragons(DND)<br>
 The following is a wiki that will guide newcomers through the app.<br>
 
-**#The Home Page**
+# **The Home Page**
 This is the first page you're greeted with once the application starts, from here you'll be able to navigate to the 4 other pages included in this application. 
 ![image](https://github.com/eoinocathasaigh/DNDApp/assets/127898301/e81ef8a4-fce9-4929-8907-aeeb2455cf8e)
 ![image](https://github.com/eoinocathasaigh/DNDApp/assets/127898301/26008797-d001-4b7a-b8c1-61620454227a)
