@@ -17,7 +17,6 @@ This area caters more to those who want to explore more advanced areas of the ga
 ### Explanation
 When you click on one of these buttons, no matter how you're using the app you will be brought to a specialized web page for the area you clicked on. For example, if I click on the Dragons Button I am brought to this web page:<br>
 ![image](https://github.com/eoinocathasaigh/DNDApp/assets/127898301/c85e177f-69af-4028-8ff5-beff0e4d6af5)
-![image](https://github.com/eoinocathasaigh/DNDApp/assets/127898301/8fe7a622-fd30-4a2c-bab6-6fd9c1e1edf8),br>
+![image](https://github.com/eoinocathasaigh/DNDApp/assets/127898301/8fe7a622-fd30-4a2c-bab6-6fd9c1e1edf8)
 
 Go ahead an explore the various regions these buttons will take you to, you might learn something along the way.
-
